@@ -1,5 +1,5 @@
 {
-  "total_deaths": "74,808+",
+  "total_deaths": "74,809+",
   "children_deaths": "21,976+",
   "women_deaths": "12,500+",
   "total_injured": "176,416+",
@@ -14,10 +14,10 @@
   "west_bank_killed": "1,130+",
   "west_bank_children_killed": "240+",
   "known_named_victims": "72,835+",
-  "last_data_update": "2026-12-02",
-  "last_updated": "2026-12-03 02:18 UTC",
-  "days_of_conflict": 1153,
-  "fetch_timestamp": "2026-12-03T02:18:53.225652",
+  "last_data_update": "2026-12-03",
+  "last_updated": "2026-12-04 04:18 UTC",
+  "days_of_conflict": 1154,
+  "fetch_timestamp": "2026-12-04T04:18:02.588599",
   "source": "Tech for Palestine - Palestine Datasets (Gaza MoH / UN OCHA)",
   "source_url": "https://data.techforpalestine.org/api/v3/summary.json",
   "sources": [

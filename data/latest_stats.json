@@ -15,9 +15,9 @@
   "west_bank_children_killed": "240+",
   "known_named_victims": "72,835+",
   "last_data_update": "2026-12-10",
-  "last_updated": "2026-12-10 18:13 UTC",
-  "days_of_conflict": 1160,
-  "fetch_timestamp": "2026-12-10T18:13:12.982576",
+  "last_updated": "2026-12-11 19:35 UTC",
+  "days_of_conflict": 1161,
+  "fetch_timestamp": "2026-12-11T19:35:52.730010",
   "source": "Tech for Palestine - Palestine Datasets (Gaza MoH / UN OCHA)",
   "source_url": "https://data.techforpalestine.org/api/v3/summary.json",
   "sources": [

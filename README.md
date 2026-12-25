@@ -17,15 +17,15 @@
 ### Statistics Badges
 
 
-[![Death Toll](https://img.shields.io/badge/Death%20Toll-74,962%2B-red?style=for-the-badge)](https://github.com/sharifderhem/Gaza-Genocide)
+[![Death Toll](https://img.shields.io/badge/Death%20Toll-74,968%2B-red?style=for-the-badge)](https://github.com/sharifderhem/Gaza-Genocide)
 [![Children Killed](https://img.shields.io/badge/Children%20Killed-21,976%2B-orange?style=for-the-badge)](https://github.com/sharifderhem/Gaza-Genocide)
 [![Women Killed](https://img.shields.io/badge/Women%20Killed-12,500%2B-purple?style=for-the-badge)](https://github.com/sharifderhem/Gaza-Genocide)
-[![Injured](https://img.shields.io/badge/Injured-176,732%2B-yellow?style=for-the-badge)](https://github.com/sharifderhem/Gaza-Genocide)
+[![Injured](https://img.shields.io/badge/Injured-176,750%2B-yellow?style=for-the-badge)](https://github.com/sharifderhem/Gaza-Genocide)
 [![Journalists Killed](https://img.shields.io/badge/Journalists%20Killed-263%2B-critical?style=for-the-badge)](https://github.com/sharifderhem/Gaza-Genocide)
 [![Medical Staff Killed](https://img.shields.io/badge/Medical%20Staff%20Killed-1,723%2B-lightgrey?style=for-the-badge)](https://github.com/sharifderhem/Gaza-Genocide)
 [![Displaced](https://img.shields.io/badge/Displaced-1.9M%2B-blue?style=for-the-badge)](https://github.com/sharifderhem/Gaza-Genocide)
 [![Hospitals](https://img.shields.io/badge/Hospitals%20Operational-15/36-green?style=for-the-badge)](https://github.com/sharifderhem/Gaza-Genocide)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-24%2010:24%20UTC-blue?style=for-the-badge)](https://github.com/sharifderhem/Gaza-Genocide)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-25%2010:34%20UTC-blue?style=for-the-badge)](https://github.com/sharifderhem/Gaza-Genocide)
 
 ---
 
@@ -58,14 +58,14 @@ The Gaza Strip, home to 2.3 million people, is experiencing an unprecedented hum
 
 | Category | LIVE COUNT | Last Updated | Status |
 |----------|------------|--------------|--------|
-| Total Deaths | 74,962+ | 2026-12-24 10:24 UTC | 🔴 LIVE |
-| Children Killed | 21,976+ | 2026-12-24 10:24 UTC | 🟠 LIVE |
-| Women Killed | 12,500+ | 2026-12-24 10:24 UTC | 🔴 LIVE |
-| Injured | 176,732+ | 2026-12-24 10:24 UTC | 🟡 LIVE |
-| Journalists Killed | 263+ | 2026-12-24 10:24 UTC | ⚫ LIVE |
-| Medical Staff Killed | 1,723+ | 2026-12-24 10:24 UTC | ⚪ LIVE |
-| Displaced | 1.9M+ | 2026-12-24 10:24 UTC | 🔵 LIVE |
-| Hospitals | 15/36 | 2026-12-24 10:24 UTC | 🟢 LIVE |
+| Total Deaths | 74,968+ | 2026-12-25 10:34 UTC | 🔴 LIVE |
+| Children Killed | 21,976+ | 2026-12-25 10:34 UTC | 🟠 LIVE |
+| Women Killed | 12,500+ | 2026-12-25 10:34 UTC | 🔴 LIVE |
+| Injured | 176,750+ | 2026-12-25 10:34 UTC | 🟡 LIVE |
+| Journalists Killed | 263+ | 2026-12-25 10:34 UTC | ⚫ LIVE |
+| Medical Staff Killed | 1,723+ | 2026-12-25 10:34 UTC | ⚪ LIVE |
+| Displaced | 1.9M+ | 2026-12-25 10:34 UTC | 🔵 LIVE |
+| Hospitals | 15/36 | 2026-12-25 10:34 UTC | 🟢 LIVE |
 
 ---
 
@@ -246,7 +246,7 @@ This documentation is released under [Creative Commons Attribution 4.0 Internati
 
 ---
 
-**Last Updated**: 2026-12-24 10:24 UTC
+**Last Updated**: 2026-12-25 10:34 UTC
 
 **Star this repo** ⭐ to help spread awareness and keep this documentation visible.
 

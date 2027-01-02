@@ -25,7 +25,7 @@
 [![Medical Staff Killed](https://img.shields.io/badge/Medical%20Staff%20Killed-1,723%2B-lightgrey?style=for-the-badge)](https://github.com/sharifderhem/Gaza-Genocide)
 [![Displaced](https://img.shields.io/badge/Displaced-1.9M%2B-blue?style=for-the-badge)](https://github.com/sharifderhem/Gaza-Genocide)
 [![Hospitals](https://img.shields.io/badge/Hospitals%20Operational-15/36-green?style=for-the-badge)](https://github.com/sharifderhem/Gaza-Genocide)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2027-01-01%2011:06%20UTC-blue?style=for-the-badge)](https://github.com/sharifderhem/Gaza-Genocide)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2027-01-02%2010:24%20UTC-blue?style=for-the-badge)](https://github.com/sharifderhem/Gaza-Genocide)
 
 ---
 
@@ -58,14 +58,14 @@ The Gaza Strip, home to 2.3 million people, is experiencing an unprecedented hum
 
 | Category | LIVE COUNT | Last Updated | Status |
 |----------|------------|--------------|--------|
-| Total Deaths | 75,009+ | 2027-01-01 11:06 UTC | 🔴 LIVE |
-| Children Killed | 21,976+ | 2027-01-01 11:06 UTC | 🟠 LIVE |
-| Women Killed | 12,500+ | 2027-01-01 11:06 UTC | 🔴 LIVE |
-| Injured | 176,849+ | 2027-01-01 11:06 UTC | 🟡 LIVE |
-| Journalists Killed | 263+ | 2027-01-01 11:06 UTC | ⚫ LIVE |
-| Medical Staff Killed | 1,723+ | 2027-01-01 11:06 UTC | ⚪ LIVE |
-| Displaced | 1.9M+ | 2027-01-01 11:06 UTC | 🔵 LIVE |
-| Hospitals | 15/36 | 2027-01-01 11:06 UTC | 🟢 LIVE |
+| Total Deaths | 75,009+ | 2027-01-02 10:24 UTC | 🔴 LIVE |
+| Children Killed | 21,976+ | 2027-01-02 10:24 UTC | 🟠 LIVE |
+| Women Killed | 12,500+ | 2027-01-02 10:24 UTC | 🔴 LIVE |
+| Injured | 176,849+ | 2027-01-02 10:24 UTC | 🟡 LIVE |
+| Journalists Killed | 263+ | 2027-01-02 10:24 UTC | ⚫ LIVE |
+| Medical Staff Killed | 1,723+ | 2027-01-02 10:24 UTC | ⚪ LIVE |
+| Displaced | 1.9M+ | 2027-01-02 10:24 UTC | 🔵 LIVE |
+| Hospitals | 15/36 | 2027-01-02 10:24 UTC | 🟢 LIVE |
 
 ---
 
@@ -246,7 +246,7 @@ This documentation is released under [Creative Commons Attribution 4.0 Internati
 
 ---
 
-**Last Updated**: 2027-01-01 11:06 UTC
+**Last Updated**: 2027-01-02 10:24 UTC
 
 **Star this repo** ⭐ to help spread awareness and keep this documentation visible.
 
